@@ -5,6 +5,13 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description" content="MODULA STUDIO — кухни на заказ в Минске. Проекты, конфигуратор и расчёт стоимости в BYN." />
     <title>MODULA STUDIO — кухни на заказ в Минске</title>
+    <script>
+      if (/^#\/?configurator\/?$/i.test(location.hash)) {
+        history.scrollRestoration = 'manual';
+        history.replaceState(history.state, '', location.pathname + location.search);
+        window.scrollTo(0, 0);
+      }
+    </script>
     <script type="module" crossorigin src="./assets/index-BSa9i2QQ.js"></script>
     <link rel="stylesheet" crossorigin href="./assets/index-7hvxLoeG.css">
   </head>
